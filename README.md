@@ -104,7 +104,7 @@ Tenho interesse em **arquitetura de software, desenvolvimento de APIs, automa√ß√
   <a href="https://linkedin.com/in/andrefernandes1010">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:SEU_EMAIL_AQUI@gmail.com">
+  <a href="mailto:aalvesrosa4@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/andrefernandes10">
