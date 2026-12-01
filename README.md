@@ -49,7 +49,7 @@ Tenho interesse em **arquitetura de software, desenvolvimento de APIs, automa√ß√
 ### Banco de Dados & Infraestrutura
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,docker,git,github&theme=dark" height="45" alt="Banco de dados e infraestrutura" />
-  <img src="https://cdn.simpleicons.org/firebird/F40D12" height="45" alt="Firebird" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebird/firebird-original.svg" height="45" alt="Firebird" />
 </p>
 
 ---
