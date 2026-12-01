@@ -68,17 +68,19 @@ Tenho interesse em **arquitetura de software, desenvolvimento de APIs, automaç�
 
 ## 📊 GitHub Analytics
 
+<!-- Cards gerados pela Action "Profile Summary Cards" (arquivos no próprio repositório) -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andrefernandes10&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrefernandes10&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" alt="Linguagens mais usadas" />
+  <img height="180" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Detalhes do perfil" />
+  <img height="180" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Estatísticas do GitHub" />
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositórios por linguagem" />
+  <img height="180" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Linguagens com mais commits" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=andrefernandes10&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="Streak do GitHub" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andrefernandes10&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade" />
 </p>
 
 ---
